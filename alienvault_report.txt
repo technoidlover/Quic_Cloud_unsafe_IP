@@ -1,0 +1,589 @@
+AlienVault OTX IP CheckList - Báo Cáo An Toàn
+Thời gian: 2026-02-09 00:55:30
+================================================================================
+
+TÓM TẮT:
+  Tổng số IP:        154
+  ✅ An toàn:        96
+  ⚠️  Đáng ngờ:      4
+  🚨 Độc hại:        0
+  ❓ Chưa có dữ liệu: 0
+  ❌ Lỗi:            54
+
+================================================================================
+
+CHI TIẾT:
+
+
+⚠️  IP ĐÁNG NGỜ:
+--------------------------------------------------------------------------------
+  IP: 104.244.77.37
+     Pulses: 1
+     Quốc gia: Luxembourg
+     ASN: AS53667 frantech solutions
+
+  IP: 136.243.106.228
+     Pulses: 1
+     Quốc gia: Germany
+     ASN: AS24940 hetzner online gmbh
+
+  IP: 146.88.239.197
+     Pulses: 2
+     Quốc gia: Canada
+     ASN: AS53589 planethoster
+
+  IP: 167.88.61.211
+     Pulses: 1
+     Quốc gia: United States of America
+     ASN: AS63023 gthost
+
+
+✅ IP AN TOÀN:
+--------------------------------------------------------------------------------
+  IP: 102.221.36.98
+     Quốc gia: South Africa
+     ASN: AS328170 african network information center
+
+  IP: 103.106.229.82
+     Quốc gia: India
+     ASN: ASNone 
+
+  IP: 103.106.229.94
+     Quốc gia: India
+     ASN: ASNone 
+
+  IP: 103.146.63.42
+     Quốc gia: Indonesia
+     ASN: AS139457 pt semut data indonesia
+
+  IP: 103.152.118.219
+     Quốc gia: Indonesia
+     ASN: AS140443 pt herza digital indonesia
+
+  IP: 103.152.118.72
+     Quốc gia: Indonesia
+     ASN: AS140443 pt herza digital indonesia
+
+  IP: 103.164.203.163
+     Quốc gia: Malaysia
+     ASN: AS132372 gb network solutions sdn. bhd.
+
+  IP: 103.167.151.84
+     Quốc gia: Sweden
+     ASN: AS63473 hosthatch  llc
+
+  IP: 103.72.163.222
+     Quốc gia: Malaysia
+     ASN: AS132372 gb network solutions sdn. bhd.
+
+  IP: 103.75.117.169
+     Quốc gia: Hong Kong
+     ASN: AS133752 leaseweb asia pacific pte. ltd.
+
+  IP: 108.61.158.223
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 108.61.200.94
+     Quốc gia: Japan
+     ASN: AS20473 the constant company  llc
+
+  IP: 109.248.43.195
+     Quốc gia: Czechia
+     ASN: AS202297 skylon solutions limited
+
+  IP: 135.125.104.145
+     Quốc gia: France
+     ASN: AS16276 ovh sas
+
+  IP: 139.84.230.39
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 141.164.38.65
+     Quốc gia: Korea, Republic of
+     ASN: AS20473 the constant company  llc
+
+  IP: 141.227.158.131
+     Quốc gia: France
+     ASN: ASNone 
+
+  IP: 144.202.90.7
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 147.78.0.165
+     Quốc gia: Canada
+     ASN: AS136258 brainstorm network  inc
+
+  IP: 147.78.3.161
+     Quốc gia: Ukraine
+     ASN: AS48031 pe ivanov vitaliy sergeevich
+
+  IP: 149.28.136.245
+     Quốc gia: Singapore
+     ASN: AS20473 the constant company  llc
+
+  IP: 149.28.47.113
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 149.28.85.239
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 15.204.106.41
+     Quốc gia: United States of America
+     ASN: AS16276 ovh sas
+
+  IP: 15.204.231.24
+     Quốc gia: United States of America
+     ASN: AS16276 ovh sas
+
+  IP: 15.235.180.91
+     Quốc gia: United States of America
+     ASN: AS16276 ovh sas
+
+  IP: 15.235.181.227
+     Quốc gia: United States of America
+     ASN: AS16276 ovh sas
+
+  IP: 152.53.162.246
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 152.53.167.143
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 152.53.168.39
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 152.53.169.106
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 152.53.36.14
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 152.53.38.14
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 154.205.144.192
+     Quốc gia: United States of America
+     ASN: AS399674 internet hostspace global inc
+
+  IP: 155.138.221.81
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 156.67.218.140
+     Quốc gia: Cyprus
+     ASN: AS47583 hostinger international limited
+
+  IP: 158.51.123.249
+     Quốc gia: Canada
+     ASN: AS62563 globaltelehost corp
+
+  IP: 162.254.117.80
+     Quốc gia: United States of America
+     ASN: AS54555 host duplex  llc
+
+  IP: 162.254.118.29
+     Quốc gia: United States of America
+     ASN: AS54555 host duplex  llc
+
+  IP: 163.182.174.161
+     Quốc gia: United States of America
+     ASN: AS40244 turnkey internet inc.
+
+  IP: 163.47.21.168
+     Quốc gia: New Zealand
+     ASN: AS136557 host universal pty ltd
+
+  IP: 164.52.202.100
+     Quốc gia: India
+     ASN: AS132420 282  sector 19
+
+  IP: 167.71.185.204
+     Quốc gia: United States of America
+     ASN: AS14061 digitalocean  llc
+
+  IP: 170.249.218.98
+     Quốc gia: United States of America
+     ASN: AS63410 privatesystems networks
+
+  IP: 173.234.26.74
+     Quốc gia: United States of America
+     ASN: AS63018 dedicated.com
+
+  IP: 176.9.114.118
+     Quốc gia: Germany
+     ASN: AS24940 hetzner online gmbh
+
+  IP: 178.17.171.177
+     Quốc gia: Moldova, Republic of
+     ASN: AS43289 i.c.s. trabia-network s.r.l.
+
+  IP: 178.22.124.251
+     Quốc gia: Iran, Islamic Republic of
+     ASN: AS43754 asiatech data transmission company
+
+  IP: 178.255.220.12
+     ASN: AS44901 belcloud ltd
+
+  IP: 18.192.146.200
+     Quốc gia: Germany
+     ASN: AS16509 amazon.com inc
+
+  IP: 185.116.60.231
+     Quốc gia: Italy
+     ASN: AS60798 servereasy srl
+
+  IP: 185.116.60.232
+     Quốc gia: Italy
+     ASN: AS60798 servereasy srl
+
+  IP: 185.126.237.51
+     Quốc gia: Canada
+     ASN: AS9009 m247 ltd
+
+  IP: 185.212.169.91
+     Quốc gia: Denmark
+     ASN: AS9009 m247 ltd
+
+  IP: 185.228.26.40
+     Quốc gia: Bulgaria
+     ASN: AS197216 delta hightech ltd.
+
+  IP: 185.231.233.130
+     Quốc gia: Portugal
+     ASN: AS204094 i4w - web solutions  lda
+
+  IP: 185.53.57.40
+     Quốc gia: United Kingdom of Great Britain and Northern Ireland
+     ASN: AS12488 krystal solutions llp
+
+  IP: 185.53.57.89
+     Quốc gia: United Kingdom of Great Britain and Northern Ireland
+     ASN: AS12488 krystal solutions llp
+
+  IP: 188.172.228.182
+     Quốc gia: Canada
+     ASN: ASNone 
+
+  IP: 188.172.229.113
+     Quốc gia: Ireland
+     ASN: ASNone 
+
+  IP: 188.64.184.71
+     Quốc gia: United Kingdom of Great Britain and Northern Ireland
+     ASN: AS47625 paul david hughes trading as hosting systems
+
+  IP: 190.92.176.5
+     Quốc gia: Argentina
+     ASN: AS55293 a2 hosting  inc.
+
+  IP: 191.96.101.140
+     Quốc gia: United States of America
+     ASN: AS397423 tier.net technologies llc
+
+  IP: 192.248.156.201
+     Quốc gia: United Kingdom of Great Britain and Northern Ireland
+     ASN: AS20473 the constant company  llc
+
+  IP: 192.248.191.135
+     Quốc gia: Germany
+     ASN: AS20473 the constant company  llc
+
+  IP: 192.99.38.117
+     Quốc gia: Canada
+     ASN: AS16276 ovh sas
+
+  IP: 193.203.191.189
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 194.36.144.221
+     Quốc gia: Austria
+     ASN: AS197540 netcup gmbh
+
+  IP: 195.137.220.243
+     Quốc gia: Sweden
+     ASN: AS8100 quadranet enterprises llc
+
+  IP: 195.231.17.141
+     Quốc gia: Italy
+     ASN: AS202242 aruba s.p.a.
+
+  IP: 199.247.28.91
+     Quốc gia: Netherlands
+     ASN: AS20473 the constant company  llc
+
+  IP: 199.59.247.242
+     Quốc gia: Canada
+     ASN: AS53589 planethoster
+
+  IP: 201.182.97.70
+     Quốc gia: Brazil
+     ASN: AS267507 loophost datacenter
+
+  IP: 209.124.84.191
+     Quốc gia: United States of America
+     ASN: AS55293 a2 hosting  inc.
+
+  IP: 209.208.26.218
+     Quốc gia: United States of America
+     ASN: AS6364 atlantic.net
+
+  IP: 211.23.143.87
+     Quốc gia: Taiwan
+     ASN: AS3462 data communication business group
+
+  IP: 213.159.1.75
+     Quốc gia: Türkiye
+     ASN: AS42807 aerotek bilisim sanayi ve ticaret as
+
+  IP: 213.183.48.170
+     Quốc gia: Russian Federation
+     ASN: AS56630 melbikomas uab
+
+  IP: 213.184.85.245
+     Quốc gia: Netherlands
+     ASN: AS49981 worldstream b.v.
+
+  IP: 216.128.179.195
+     Quốc gia: Canada
+     ASN: AS20473 the constant company  llc
+
+  IP: 216.238.104.48
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 216.238.71.13
+     Quốc gia: United States of America
+     ASN: AS20473 the constant company  llc
+
+  IP: 23.160.56.125
+     ASN: ASNone 
+
+  IP: 23.95.72.16
+     Quốc gia: United States of America
+     ASN: AS36352 colocrossing
+
+  IP: 31.131.4.244
+     Quốc gia: Moldova, Republic of
+     ASN: AS43588 im level 7 srl
+
+  IP: 31.22.115.186
+     Quốc gia: Greece
+     ASN: AS197746 georgios vardikos trading as hyperhosting
+
+  IP: 31.40.212.152
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 37.120.163.165
+     Quốc gia: Germany
+     ASN: AS197540 netcup gmbh
+
+  IP: 38.114.121.40
+     Quốc gia: United States of America
+     ASN: AS18590 chi networks
+
+  IP: 38.54.30.228
+     Quốc gia: United States of America
+     ASN: AS55320 knode technology company limited
+
+  IP: 38.54.79.187
+     Quốc gia: United States of America
+     ASN: AS174 cogent communications
+
+  IP: 38.60.253.237
+     Quốc gia: United States of America
+     ASN: AS174 cogent communications
+
+  IP: 40.160.225.31
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 40.160.241.195
+     Quốc gia: United States of America
+     ASN: ASNone 
+
+  IP: 41.185.29.210
+     Quốc gia: South Africa
+     ASN: AS36943 african network information center
+
+  IP: 41.223.52.170
+     Quốc gia: Egypt
+     ASN: AS33785 african network information center
+
+
+❌ LỖI KIỂM TRA:
+--------------------------------------------------------------------------------
+  IP: 45.124.65.86
+     Lỗi: HTTP 429
+
+  IP: 45.248.77.61
+     Lỗi: HTTP 429
+
+  IP: 45.32.123.201
+     Lỗi: HTTP 429
+
+  IP: 45.32.183.112
+     Lỗi: HTTP 429
+
+  IP: 45.32.203.144
+     Lỗi: HTTP 429
+
+  IP: 45.32.67.144
+     Lỗi: HTTP 429
+
+  IP: 45.32.77.223
+     Lỗi: HTTP 429
+
+  IP: 45.63.67.181
+     Lỗi: HTTP 429
+
+  IP: 45.76.252.131
+     Lỗi: HTTP 429
+
+  IP: 45.77.148.74
+     Lỗi: HTTP 429
+
+  IP: 45.77.165.216
+     Lỗi: HTTP 429
+
+  IP: 45.77.51.171
+     Lỗi: HTTP 429
+
+  IP: 46.250.220.133
+     Lỗi: HTTP 429
+
+  IP: 49.12.102.29
+     Lỗi: HTTP 429
+
+  IP: 5.134.119.103
+     Lỗi: HTTP 429
+
+  IP: 51.158.202.109
+     Lỗi: HTTP 429
+
+  IP: 51.161.196.212
+     Lỗi: HTTP 429
+
+  IP: 51.68.143.214
+     Lỗi: HTTP 429
+
+  IP: 51.81.33.156
+     Lỗi: HTTP 429
+
+  IP: 51.89.11.45
+     Lỗi: HTTP 429
+
+  IP: 54.36.103.97
+     Lỗi: HTTP 429
+
+  IP: 57.129.146.219
+     Lỗi: HTTP 429
+
+  IP: 57.131.30.109
+     Lỗi: HTTP 429
+
+  IP: 61.219.247.87
+     Lỗi: HTTP 429
+
+  IP: 61.219.247.90
+     Lỗi: HTTP 429
+
+  IP: 64.176.165.8
+     Lỗi: HTTP 429
+
+  IP: 64.176.4.251
+     Lỗi: HTTP 429
+
+  IP: 64.227.16.93
+     Lỗi: HTTP 429
+
+  IP: 65.108.104.232
+     Lỗi: HTTP 429
+
+  IP: 65.109.39.175
+     Lỗi: HTTP 429
+
+  IP: 65.20.76.133
+     Lỗi: HTTP 429
+
+  IP: 65.21.81.51
+     Lỗi: HTTP 429
+
+  IP: 66.42.124.101
+     Lỗi: HTTP 429
+
+  IP: 66.42.75.121
+     Lỗi: HTTP 429
+
+  IP: 67.219.99.102
+     Lỗi: HTTP 429
+
+  IP: 69.50.95.250
+     Lỗi: HTTP 429
+
+  IP: 70.34.206.56
+     Lỗi: HTTP 429
+
+  IP: 74.91.25.147
+     Lỗi: HTTP 429
+
+  IP: 79.172.239.249
+     Lỗi: HTTP 429
+
+  IP: 81.31.156.245
+     Lỗi: HTTP 429
+
+  IP: 81.31.156.246
+     Lỗi: HTTP 429
+
+  IP: 83.138.12.246
+     Lỗi: HTTP 429
+
+  IP: 86.105.14.231
+     Lỗi: HTTP 429
+
+  IP: 86.105.14.232
+     Lỗi: HTTP 429
+
+  IP: 89.147.110.130
+     Lỗi: HTTP 429
+
+  IP: 89.58.38.4
+     Lỗi: HTTP 429
+
+  IP: 91.148.135.53
+     Lỗi: HTTP 429
+
+  IP: 91.201.67.121
+     Lỗi: HTTP 429
+
+  IP: 91.228.7.67
+     Lỗi: HTTP 429
+
+  IP: 92.118.205.75
+     Lỗi: HTTP 429
+
+  IP: 94.75.232.90
+     Lỗi: HTTP 429
+
+  IP: 95.179.145.87
+     Lỗi: HTTP 429
+
+  IP: 95.179.245.162
+     Lỗi: HTTP 429
+
+  IP: 95.216.116.209
+     Lỗi: HTTP 429
+

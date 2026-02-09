@@ -1,0 +1,24 @@
+Quic.cloud IP List Report
+
+Source: https://quic.cloud/ips
+Date: 2026-02-09
+
+Summary:
+- IP count: 154
+- Source: quic.cloud public IP list
+
+Notes and recommendations:
+- These IPs were obtained from quic.cloud/ips and appear to be infrastructure addresses used by quic.cloud.
+- For a fast scan of this list, run `check_ip_alienvault.py` (no API key required).
+- For more detailed metadata and abuse scoring, use `check_ip_abuseipdb.py` (requires API key) or `check_ip_virustotal.py` (requires API key but is rate-limited).
+
+Output files (created after running tools):
+- alienvault_report.txt / alienvault_report.json
+- abuseipdb_report.txt / abuseipdb_report.json
+- virustotal_report.txt / virustotal_report.json
+
+Recommendation:
+- Use AlienVault OTX for routine monitoring of the quic.cloud IP list.
+- Use AbuseIPDB or VirusTotal to investigate any IP flagged as suspicious.
+
+End of report.
